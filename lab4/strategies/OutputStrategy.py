@@ -1,0 +1,7 @@
+# strategies/OutputStrategy.py
+from abc import ABC, abstractmethod
+
+class OutputStrategy(ABC):
+    @abstractmethod
+    def output(self, data):
+        pass
